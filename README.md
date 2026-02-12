@@ -92,8 +92,7 @@ F1 Score: 94%
 
 💻 Installation & Usage
 1️⃣ Clone the repository
-git clone https://github.com/your-usernameNEWS_ARTICLE_ANALYSER.git
-cd NEWS_ARTICLE_ANALYSER
+git clone https://github.com/MohammedSaihan/news_article_analyser-.git
 
 2️⃣ Create virtual environment (recommended)
 python -m venv venv
